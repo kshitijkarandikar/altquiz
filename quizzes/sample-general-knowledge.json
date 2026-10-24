@@ -1,0 +1,43 @@
+{
+  "title": "General Knowledge Warm-up",
+  "questions": [
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+      "correct": 1,
+      "time": 20,
+      "image": "images/planets.svg"
+    },
+    {
+      "question": "True or false: an octopus has three hearts.",
+      "options": ["True", "False"],
+      "correct": 0,
+      "time": 15
+    },
+    {
+      "question": "What is the highest mountain in the world?",
+      "options": ["K2", "Kangchenjunga", "Mount Everest", "Lhotse"],
+      "correct": 2,
+      "time": 20,
+      "image": "images/mountain.svg"
+    },
+    {
+      "question": "How many minutes are there in one day?",
+      "options": ["1,240", "1,440", "1,640", "1,000"],
+      "correct": 1,
+      "time": 20
+    },
+    {
+      "question": "Which language has the most native speakers?",
+      "options": ["English", "Spanish", "Mandarin Chinese", "Hindi"],
+      "correct": 2,
+      "time": 20
+    },
+    {
+      "question": "True or false: Amsterdam is the capital of the Netherlands.",
+      "options": ["True", "False"],
+      "correct": 0,
+      "time": 15
+    }
+  ]
+}
