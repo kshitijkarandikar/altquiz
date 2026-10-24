@@ -1,6 +1,6 @@
 'use strict';
 
-// Quiz Cast server: serves the host screen (laptop, cast to the TV), the
+// AltQuiz server: serves the host screen (laptop, cast to the TV), the
 // player page (phones) and the quiz editor, and runs the live game over
 // socket.io. The game state lives here, so pages can reload and reconnect.
 
@@ -597,7 +597,7 @@ io.on('connection', (socket) => {
 });
 
 server.listen(PORT, () => {
-  console.log('Quiz Cast is running.');
+  console.log('AltQuiz is running.');
   console.log(`  Host screen (open on this laptop, then cast the tab): http://localhost:${PORT}/host/`);
   console.log(`  Quiz editor:                                          http://localhost:${PORT}/editor/`);
   console.log(`  Players join at:                                      ${joinUrl()}`);

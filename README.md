@@ -1,12 +1,12 @@
-# Quiz Cast
+# AltQuiz
 
 A live quiz for the living room. The laptop runs a small server and shows the host screen, which you cast to the TV with `tv-cast`. Players scan the QR code on the TV and answer on their phones.
 
 ## Start and stop
 
 ```sh
-quiz-cast/scripts/start.sh    # starts the server in the background and opens the host screen in Chrome
-quiz-cast/scripts/stop.sh     # stops it
+altquiz/scripts/start.sh    # starts the server in the background and opens the host screen in Chrome
+altquiz/scripts/stop.sh     # stops it
 ```
 
 `start.sh` installs the packages the first time, writes its output to `server.log`, and does nothing if the server is already running. Add `--no-open` to skip opening Chrome. You can also run it in the foreground with `npm start` (stop with Ctrl+C).

@@ -94,7 +94,7 @@ async function enterIdle() {
   app.innerHTML = `
     <div class="screen idle">
       <header class="idle-head">
-        <div class="logo">Quiz<span>Cast</span></div>
+        <div class="logo">Alt<span>Quiz</span></div>
         <p>Pick a quiz to open the lobby.</p>
       </header>
       <div class="quiz-grid" id="quizGrid"><div class="muted">Loading quizzes...</div></div>

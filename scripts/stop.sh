@@ -11,8 +11,8 @@ if [[ -f "$PID_FILE" ]] && kill -0 "$(cat "$PID_FILE")" 2>/dev/null; then
     sleep 0.1
   done
   kill -0 "$pid" 2>/dev/null && kill -9 "$pid"
-  echo "Quiz Cast stopped."
+  echo "AltQuiz stopped."
 else
-  echo "Quiz Cast is not running."
+  echo "AltQuiz is not running."
 fi
 rm -f "$PID_FILE"

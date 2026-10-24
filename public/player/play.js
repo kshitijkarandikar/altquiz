@@ -169,7 +169,7 @@ function showJoin() {
 function drawJoin() {
   app.innerHTML = `
     <div class="join">
-      <div class="brand">Quiz<span>Cast</span></div>
+      <div class="brand">Alt<span>Quiz</span></div>
       <div class="preview-wrap">
         <div class="preview" id="preview"></div>
         <button class="dice" id="dice" aria-label="Random look">&#127922;</button>

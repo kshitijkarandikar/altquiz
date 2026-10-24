@@ -10,7 +10,7 @@ PID_FILE=".server.pid"
 LOG_FILE="server.log"
 
 if [[ -f "$PID_FILE" ]] && kill -0 "$(cat "$PID_FILE")" 2>/dev/null; then
-  echo "Quiz Cast is already running (pid $(cat "$PID_FILE"))."
+  echo "AltQuiz is already running (pid $(cat "$PID_FILE"))."
 else
   if lsof -tiTCP:"$PORT" -sTCP:LISTEN >/dev/null 2>&1; then
     echo "Port $PORT is already in use by another program. Try: PORT=4000 $0"
@@ -24,7 +24,7 @@ else
     sleep 0.1
   done
   if ! kill -0 "$(cat "$PID_FILE")" 2>/dev/null; then
-    echo "Quiz Cast did not start. Last lines of $LOG_FILE:"
+    echo "AltQuiz did not start. Last lines of $LOG_FILE:"
     tail -n 20 "$LOG_FILE"
     rm -f "$PID_FILE"
     exit 1
