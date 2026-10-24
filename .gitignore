@@ -2,3 +2,12 @@ node_modules/
 .server.pid
 server.log
 .DS_Store
+
+# Quiz pictures stay local (they make the repo big). Keep the two sample
+# quiz images and the credits file tracked.
+quizzes/images/*
+!quizzes/images/mountain.svg
+!quizzes/images/planets.svg
+!quizzes/images/big-quiz/
+quizzes/images/big-quiz/*
+!quizzes/images/big-quiz/CREDITS.md

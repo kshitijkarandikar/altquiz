@@ -1,0 +1,605 @@
+{
+  "title": "Big Quiz Night",
+  "questions": [
+    {
+      "question": "Who was the first woman to win a Nobel Prize?",
+      "options": [
+        "Florence Nightingale",
+        "Ada Lovelace",
+        "Rosalind Franklin",
+        "Marie Curie"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/big-quiz/nobel-medal.jpg"
+    },
+    {
+      "question": "Which of the Seven Wonders of the Ancient World is still standing?",
+      "options": [
+        "Great Pyramid of Giza",
+        "Colossus of Rhodes",
+        "Lighthouse of Alexandria",
+        "Hanging Gardens of Babylon"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/big-quiz/meme-taj-mahal.jpg"
+    },
+    {
+      "question": "Which country gave the Statue of Liberty to the USA?",
+      "options": [
+        "Spain",
+        "United Kingdom",
+        "France",
+        "Netherlands"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/big-quiz/statue-of-liberty.jpg"
+    },
+    {
+      "question": "Which civilisation built Machu Picchu?",
+      "options": [
+        "Inca",
+        "Maya",
+        "Olmec",
+        "Aztec"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/big-quiz/machu-picchu.jpg"
+    },
+    {
+      "question": "How many bones are in the adult human body?",
+      "options": [
+        "186",
+        "206",
+        "226",
+        "246"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/big-quiz/skeleton.jpg"
+    },
+    {
+      "question": "In which city were the first modern Olympic Games held, in 1896?",
+      "options": [
+        "Paris",
+        "London",
+        "Rome",
+        "Athens"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/big-quiz/olympic-rings.png"
+    },
+    {
+      "question": "Which Roman city was buried by the eruption of Mount Vesuvius?",
+      "options": [
+        "Troy",
+        "Carthage",
+        "Pompeii",
+        "Sparta"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/big-quiz/vesuvius.jpg"
+    },
+    {
+      "question": "Which language has the most native speakers?",
+      "options": [
+        "Mandarin Chinese",
+        "English",
+        "Spanish",
+        "Hindi"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/big-quiz/meme-tower-of-babel.jpg"
+    },
+    {
+      "question": "Who painted the ceiling of the Sistine Chapel?",
+      "options": [
+        "Leonardo da Vinci",
+        "Raphael",
+        "Donatello",
+        "Michelangelo"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/big-quiz/sistine-ceiling.jpg"
+    },
+    {
+      "question": "What did the ancient Egyptians write on, made from a river plant?",
+      "options": [
+        "Parchment",
+        "Papyrus",
+        "Clay tablets",
+        "Bamboo"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/big-quiz/hieroglyphs.jpg"
+    },
+    {
+      "question": "Which band released \"Wonderwall\" in 1995?",
+      "options": [
+        "Oasis",
+        "Blur",
+        "Radiohead",
+        "Pulp"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/big-quiz/meme-berlin-wall.jpg"
+    },
+    {
+      "question": "Who directed \"Jurassic Park\" (1993)?",
+      "options": [
+        "James Cameron",
+        "Steven Spielberg",
+        "George Lucas",
+        "Ridley Scott"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/big-quiz/jurassic-trex.jpg"
+    },
+    {
+      "question": "Which of these is Eminem's alter ego?",
+      "options": [
+        "Ziggy Stardust",
+        "Sasha Fierce",
+        "Chris Gaines",
+        "Slim Shady"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/big-quiz/eminem.jpg"
+    },
+    {
+      "question": "Which film won 11 Oscars, tying the record set by Ben-Hur and Titanic?",
+      "options": [
+        "Avatar",
+        "Gladiator",
+        "The Lord of the Rings: The Return of the King",
+        "Forrest Gump"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/big-quiz/meme-oscars.jpg"
+    },
+    {
+      "question": "In which Daler Mehndi song (1998) does he appear as four copies of himself?",
+      "options": [
+        "Bolo Ta Ra Ra",
+        "Ho Jayegi Balle Balle",
+        "Tunak Tunak Tun",
+        "Dardi Rab Rab"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/big-quiz/daler-mehndi.jpg"
+    },
+    {
+      "question": "A. R. Rahman won two Oscars for which film?",
+      "options": [
+        "Lagaan",
+        "Slumdog Millionaire",
+        "Lion",
+        "Life of Pi"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/big-quiz/ar-rahman.jpg"
+    },
+    {
+      "question": "Who featured on Shakira's \"Hips Don't Lie\" (2006)?",
+      "options": [
+        "Wyclef Jean",
+        "Akon",
+        "Pitbull",
+        "Sean Paul"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/big-quiz/shakira.jpg"
+    },
+    {
+      "question": "Which film has the line \"I'll be back\"?",
+      "options": [
+        "RoboCop",
+        "Die Hard",
+        "Predator",
+        "The Terminator"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/big-quiz/meme-boomerang.jpg"
+    },
+    {
+      "question": "Which Indian actor appeared in \"Slumdog Millionaire\", \"Life of Pi\" and \"Jurassic World\"?",
+      "options": [
+        "Irrfan Khan",
+        "Om Puri",
+        "Anil Kapoor",
+        "Naseeruddin Shah"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/big-quiz/meme-pi-pie.jpg"
+    },
+    {
+      "question": "Which film has the line \"Why so serious?\"",
+      "options": [
+        "Joker",
+        "Batman Begins",
+        "The Dark Knight",
+        "Suicide Squad"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/big-quiz/meme-queens-guard.jpg"
+    },
+    {
+      "question": "Which planet has the most known moons?",
+      "options": [
+        "Jupiter",
+        "Neptune",
+        "Uranus",
+        "Saturn"
+      ],
+      "correct": 3,
+      "time": 30,
+      "image": "images/big-quiz/solar-system.jpg"
+    },
+    {
+      "question": "About how long does sunlight take to reach Earth?",
+      "options": [
+        "8 seconds",
+        "8 minutes",
+        "8 hours",
+        "8 days"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/big-quiz/sun.jpg"
+    },
+    {
+      "question": "Which Indian mission landed near the Moon's south pole in 2023?",
+      "options": [
+        "Mangalyaan",
+        "Chandrayaan-3",
+        "Chandrayaan-2",
+        "Aditya-L1"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/big-quiz/moon.jpg"
+    },
+    {
+      "question": "Which is the hottest planet in our solar system?",
+      "options": [
+        "Venus",
+        "Mercury",
+        "Mars",
+        "Jupiter"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/big-quiz/meme-chili.jpg"
+    },
+    {
+      "question": "A light-year is a unit of...",
+      "options": [
+        "Time",
+        "Brightness",
+        "Speed",
+        "Distance"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/big-quiz/deep-field.jpg"
+    },
+    {
+      "question": "What is at the centre of the Milky Way?",
+      "options": [
+        "A neutron star",
+        "A white dwarf",
+        "A supermassive black hole",
+        "Nothing, it is empty"
+      ],
+      "correct": 2,
+      "time": 30,
+      "image": "images/big-quiz/milky-way.jpg"
+    },
+    {
+      "question": "Roughly how many Earths would fit inside the Sun?",
+      "options": [
+        "About 1,000",
+        "About 100,000",
+        "About 1.3 million",
+        "About 1 billion"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/big-quiz/earth.jpg"
+    },
+    {
+      "question": "On which planet is Olympus Mons, the biggest volcano in the solar system?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Earth"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/big-quiz/meme-olympus.jpg"
+    },
+    {
+      "question": "What causes the Northern Lights?",
+      "options": [
+        "Particles from the Sun hitting the atmosphere",
+        "Moonlight reflecting off ice",
+        "Lightning high in the sky",
+        "City lights bouncing off clouds"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/big-quiz/aurora.jpg"
+    },
+    {
+      "question": "Which planet is light enough that it would float in water, if you had a big enough bath?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Neptune",
+        "Mars"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/big-quiz/meme-rubber-duck.jpg"
+    },
+    {
+      "question": "What are most old buildings in Amsterdam built on?",
+      "options": [
+        "Concrete rafts",
+        "Solid rock",
+        "Steel beams",
+        "Wooden poles"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/big-quiz/canal-houses.jpg"
+    },
+    {
+      "question": "On which date is King's Day (Koningsdag) normally celebrated?",
+      "options": [
+        "30 April",
+        "5 May",
+        "27 April",
+        "5 December"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/big-quiz/kings-day.jpg"
+    },
+    {
+      "question": "Whose diary was written in a hidden annex on the Prinsengracht?",
+      "options": [
+        "Hannah Arendt",
+        "Etty Hillesum",
+        "Corrie ten Boom",
+        "Anne Frank"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/big-quiz/westerkerk.jpg"
+    },
+    {
+      "question": "Which three symbols are on Amsterdam's flag?",
+      "options": [
+        "Three tulips",
+        "Three windmills",
+        "Three X's (crosses)",
+        "Three crowns"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/big-quiz/meme-windmills.jpg"
+    },
+    {
+      "question": "What does the Dutch word \"gezellig\" roughly mean?",
+      "options": [
+        "Cosy and pleasant, especially with friends",
+        "Rainy",
+        "In a hurry",
+        "Expensive"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/big-quiz/meme-birthday-circle.jpg"
+    },
+    {
+      "question": "In the story, from which country does Sinterklaas arrive by boat?",
+      "options": [
+        "Turkey",
+        "Spain",
+        "Italy",
+        "Belgium"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/big-quiz/sinterklaas.jpg"
+    },
+    {
+      "question": "What do Dutch people traditionally eat on New Year's Eve?",
+      "options": [
+        "Stroopwafels",
+        "Pannenkoeken",
+        "Poffertjes",
+        "Oliebollen"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/big-quiz/fireworks-amsterdam.jpg"
+    },
+    {
+      "question": "What is \"hagelslag\"?",
+      "options": [
+        "A hailstorm warning",
+        "Chocolate sprinkles for on bread",
+        "A Dutch card game",
+        "A herring snack"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/big-quiz/meme-hailstorm.jpg"
+    },
+    {
+      "question": "In Amsterdam, what is raw herring traditionally served with?",
+      "options": [
+        "Peanut sauce",
+        "Mayonnaise",
+        "Chopped onions and pickles",
+        "Mustard"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/big-quiz/meme-seagull.jpg"
+    },
+    {
+      "question": "What is Dutch \"drop\"?",
+      "options": [
+        "Liquorice",
+        "A rain shower",
+        "A type of beer",
+        "A bike bell"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/big-quiz/meme-dropped-ice-cream.jpg"
+    },
+    {
+      "question": "Which country's flag is this? (The names are scrambled.)",
+      "options": [
+        "UREP",
+        "TRAUSIA",
+        "NADACA",
+        "BLEANNO"
+      ],
+      "correct": 2,
+      "time": 30,
+      "image": "images/big-quiz/flag-canada.svg"
+    },
+    {
+      "question": "Which country's flag is this? (The names are scrambled.)",
+      "options": [
+        "NAPJA",
+        "SOLA",
+        "LAUPA",
+        "GLADBASHEN"
+      ],
+      "correct": 3,
+      "time": 30,
+      "image": "images/big-quiz/flag-bangladesh.svg"
+    },
+    {
+      "question": "Which country's flag is this? (The names are scrambled.)",
+      "options": [
+        "SLANDERTHEN",
+        "GLUMOXBURE",
+        "CRANFE",
+        "SUSRIA"
+      ],
+      "correct": 0,
+      "time": 30,
+      "image": "images/big-quiz/flag-netherlands.svg"
+    },
+    {
+      "question": "Which country's flag is this? (The names are scrambled.)",
+      "options": [
+        "HUNTAB",
+        "PLANE",
+        "CHAIN",
+        "MARMANY"
+      ],
+      "correct": 1,
+      "time": 30,
+      "image": "images/big-quiz/flag-nepal.svg"
+    },
+    {
+      "question": "Which country's flag is this? (The names are scrambled.)",
+      "options": [
+        "LAITY",
+        "REIGN",
+        "GRABULIA",
+        "RAILEND"
+      ],
+      "correct": 3,
+      "time": 30,
+      "image": "images/big-quiz/flag-ireland.svg"
+    },
+    {
+      "question": "Which country's flag is this? (The names are scrambled.)",
+      "options": [
+        "DRANKEM",
+        "TANGO",
+        "ZWARTLINDES",
+        "OGREGIA"
+      ],
+      "correct": 2,
+      "time": 30,
+      "image": "images/big-quiz/flag-switzerland.svg"
+    },
+    {
+      "question": "Which country's flag is this? (The names are scrambled.)",
+      "options": [
+        "BLAZIR",
+        "GALTOPUR",
+        "BOLOMICA",
+        "TANGERINA"
+      ],
+      "correct": 0,
+      "time": 30,
+      "image": "images/big-quiz/flag-brazil.svg"
+    },
+    {
+      "question": "Which country's flag is this? (The names are scrambled.)",
+      "options": [
+        "TAILY",
+        "COMIXE",
+        "GRAYHUN",
+        "RAIN"
+      ],
+      "correct": 1,
+      "time": 30,
+      "image": "images/big-quiz/flag-mexico.svg"
+    },
+    {
+      "question": "Which country's flag is this? (The names are scrambled.)",
+      "options": [
+        "FLANDIN",
+        "YARNOW",
+        "CLEANID",
+        "WEDNES"
+      ],
+      "correct": 3,
+      "time": 30,
+      "image": "images/big-quiz/flag-sweden.svg"
+    },
+    {
+      "question": "Which country's flag is this? (The names are scrambled.)",
+      "options": [
+        "GRINE",
+        "KANJISTATI",
+        "NIDIA",
+        "LEINARD"
+      ],
+      "correct": 2,
+      "time": 30,
+      "image": "images/big-quiz/flag-india.svg"
+    }
+  ]
+}
