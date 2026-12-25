@@ -33,6 +33,18 @@ const label = (key) => {
   return words.charAt(0).toUpperCase() + words.slice(1);
 };
 
+// The look a style's tile shows, as explicit part values, so that picking the
+// tile gives the player exactly that avatar.
+function sampleOptions(key, style, fixed, parts) {
+  const { extra } = createAvatar(style, { seed: key, ...fixed }).toJson();
+  const out = {};
+  for (const part of parts) {
+    const v = String([].concat(extra[part.key])[0]).replace(/^#/, '');
+    out[part.key] = part.values.includes(v) ? v : part.values[0]; // values[0] is 'none' for optional parts
+  }
+  return out;
+}
+
 function buildStyle([key, name, fixed, labels]) {
   const style = collection[key];
   const props = style.schema.properties || {};
@@ -57,6 +69,7 @@ function buildStyle([key, name, fixed, labels]) {
     key,
     label: name,
     parts,
+    sample: sampleOptions(key, style, fixed, parts),
     fixed,
     style,
     credit: {
@@ -71,9 +84,9 @@ function buildStyle([key, name, fixed, labels]) {
 
 const STYLES = new Map(STYLE_LIST.filter(([key]) => collection[key]).map((s) => [s[0], buildStyle(s)]));
 
-// What the phone's avatar builder needs: styles, parts, values and credits.
+// What the phone's avatar builder needs: styles, parts, values, sample looks and credits.
 function publicStyles() {
-  return [...STYLES.values()].map(({ key, label: name, parts, credit }) => ({ key, label: name, parts, credit }));
+  return [...STYLES.values()].map(({ key, label: name, parts, sample, credit }) => ({ key, label: name, parts, sample, credit }));
 }
 
 // Keeps only known parts and values, so a player cannot store junk.
@@ -90,7 +103,6 @@ function cleanOptions(st, input) {
 const cache = new Map();
 
 // Renders an SVG from query values. Unknown parts or values are ignored.
-// `seed` alone gives a sample avatar for the style picker.
 function render(st, query) {
   const s = STYLES.get(st);
   if (!s) return null;
