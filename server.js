@@ -5,6 +5,7 @@
 // socket.io. The game state lives here, so pages can reload and reconnect.
 
 const express = require('express');
+const compression = require('compression');
 const http = require('http');
 const os = require('os');
 const fs = require('fs');
@@ -21,6 +22,7 @@ const PUBLIC_DIR = path.join(__dirname, 'public');
 
 const COUNTDOWN_MS = 3000; // "get ready" screen before the options appear
 const GRACE_MS = 300; // late answers still count, to cover network delay
+const AWAY_MS = 8000; // how long a question waits for a phone that lost its connection
 const MAX_NAME = 16;
 const MAX_PLAYERS = 100;
 const IMAGE_EXT = new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.avif']);
@@ -243,10 +245,11 @@ function endQuestion() {
   game.state = 'reveal';
 }
 
-// Ends the question early once every connected player has answered.
+// Ends the question early once every player has answered. Someone who just
+// dropped off gets AWAY_MS to come back before the question goes on without them.
 function endIfAllAnswered() {
   if (game.state !== 'question') return;
-  const active = [...players.values()].filter((p) => p.connected);
+  const active = [...players.values()].filter((p) => p.connected || Date.now() - p.leftAt < AWAY_MS);
   if (active.length && active.every((p) => game.answers.has(p.id))) endQuestion();
 }
 
@@ -413,6 +416,7 @@ function cleanAvatar(a) {
 
 const app = express();
 app.disable('x-powered-by');
+app.use(compression()); // many phones load the page at once over the same wifi
 
 const localOnly = (req, res, next) =>
   isLocal(req.socket.remoteAddress)
@@ -545,6 +549,15 @@ io.on('connection', (socket) => {
 
   socket.on('player:join', (data, ack) => {
     if (typeof ack !== 'function') return;
+    // The phone picks its token and sends the join again if no reply came, so
+    // a join that already worked must return the same player.
+    const token = /^[0-9a-f]{32}$/.test(data && data.token) ? data.token : crypto.randomBytes(16).toString('hex');
+    const existing = players.get(byToken.get(token));
+    if (existing) {
+      attach(existing);
+      ack({ ok: true, id: existing.id, token });
+      return broadcast();
+    }
     const name = String((data && data.name) || '')
       .replace(/\s+/g, ' ')
       .trim()
@@ -557,7 +570,7 @@ io.on('connection', (socket) => {
     if (players.size >= MAX_PLAYERS) return ack({ ok: false, error: 'The game is full.' });
     const p = {
       id: crypto.randomBytes(6).toString('hex'),
-      token: crypto.randomBytes(16).toString('hex'),
+      token,
       name,
       avatar: cleanAvatar(data.avatar),
       joinedAt: Date.now(),
@@ -591,8 +604,13 @@ io.on('connection', (socket) => {
     if (!player || player.socketId !== socket.id) return;
     player.connected = false;
     player.socketId = null;
-    endIfAllAnswered();
+    player.leftAt = Date.now();
     broadcast();
+    setTimeout(() => {
+      if (game.state !== 'question') return;
+      endIfAllAnswered();
+      if (game.state !== 'question') broadcast();
+    }, AWAY_MS + 50);
   });
 });
 

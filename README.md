@@ -19,6 +19,8 @@ The server prints three addresses:
 
 Phones must be on the same wifi as the laptop. The first time, macOS may ask whether `node` can accept incoming connections: click Allow, or phones cannot connect.
 
+The wifi does not need internet access: fonts, avatars and scripts all come from the laptop. If a phone loses the connection while joining or answering, it sends the join or answer again by itself. Tested with 25 simulated phones joining at the same moment; the limit is 100 players (`MAX_PLAYERS` in `server.js`).
+
 Use `PORT=4000 scripts/start.sh` for another port. If the QR code shows the wrong IP address (for example with a VPN on), set it yourself: `HOST_IP=192.168.2.18 scripts/start.sh`.
 
 ## Running a game

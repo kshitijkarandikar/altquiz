@@ -64,6 +64,7 @@ socket.on('connect', () => {
       if (res && res.ok) {
         mode = 'game';
         viewKey = '';
+        if (pending) sendAnswer(); // tapped while the connection was down
       } else {
         token = null;
         store.set('quiz.token', null);
@@ -126,14 +127,19 @@ const BLOB_STYLE = {
     kind: p.key === 'c' ? 'color' : 'variant',
     values: p.list.map((_, i) => i),
   })),
+  sample: { c: 6, s: 0, e: 1, m: 1, h: 2 },
   credit: null,
 };
 
-async function loadStyles() {
+async function loadStyles(tries = 3) {
   if (styles) return;
   try {
-    styles = [BLOB_STYLE, ...(await fetch('/avatar-styles.json').then((r) => r.json())).styles];
+    styles = [BLOB_STYLE, ...(await fetch('/avatar-styles.json', { cache: 'no-cache' }).then((r) => r.json())).styles];
   } catch (e) {
+    if (tries > 1) {
+      await new Promise((r) => setTimeout(r, 1000));
+      return loadStyles(tries - 1);
+    }
     styles = [BLOB_STYLE];
   }
   const known = styles.some((s) => s.key === (profile.avatar.st || 'blob'));
@@ -145,6 +151,9 @@ const styleOf = (a) => styles.find((s) => s.key === (a.st || 'blob')) || BLOB_ST
 const pickOne = (list) => list[Math.floor(Math.random() * list.length)];
 const getPart = (a, key) => (Avatar.isBlob(a) ? a[key] : (a.o || {})[key]);
 const withPart = (a, key, v) => (Avatar.isBlob(a) ? { ...a, [key]: v } : { ...a, o: { ...a.o, [key]: v } });
+
+// The look shown on a style's tile. Picking the tile gives exactly this.
+const sampleAvatar = (s) => (s.key === 'blob' ? { st: 'blob', ...s.sample } : { st: s.key, o: { ...s.sample } });
 
 function randomAvatar(st) {
   if (st === 'blob') return Avatar.random();
@@ -191,7 +200,7 @@ function drawJoin() {
     const b = e.target.closest('button');
     if (!b) return;
     if (builderTab === 'st') {
-      if (b.dataset.v !== (profile.avatar.st || 'blob')) profile.avatar = randomAvatar(b.dataset.v);
+      if (b.dataset.v !== (profile.avatar.st || 'blob')) profile.avatar = sampleAvatar(styles.find((s) => s.key === b.dataset.v));
     } else {
       const part = styleOf(profile.avatar).parts.find((p) => p.key === builderTab);
       const v = part.values[Number(b.dataset.i)];
@@ -233,8 +242,7 @@ function drawBuilder(spin) {
     choices.className = 'choices styles';
     choices.innerHTML = styles
       .map((s) => {
-        const sample = s.key === style.key ? a : s.key === 'blob' ? { st: 'blob', c: 6, s: 0, e: 1, m: 1, h: 2 } : null;
-        const img = sample ? Avatar.html(sample) : `<img class="avatar" src="/avatar/${s.key}.svg?seed=${s.key}" alt="" loading="lazy">`;
+        const img = Avatar.html(s.key === style.key ? a : sampleAvatar(s));
         return `<button class="choice${s.key === style.key ? ' on' : ''}" data-v="${s.key}">${img}<span>${esc(s.label)}</span></button>`;
       })
       .join('');
@@ -261,6 +269,8 @@ function drawBuilder(spin) {
     : '';
 }
 
+const newToken = () => [...crypto.getRandomValues(new Uint8Array(16))].map((b) => b.toString(16).padStart(2, '0')).join('');
+
 function join() {
   const nameEl = document.getElementById('name');
   const err = document.getElementById('err');
@@ -275,9 +285,23 @@ function join() {
   err.textContent = '';
   profile.name = name;
   store.set('quiz.profile', JSON.stringify(profile));
-  socket.emit('player:join', { name, avatar: profile.avatar }, (res) => {
+  // Saved before the reply, so a reload while joining finds the same player.
+  const joinToken = newToken();
+  store.set('quiz.token', joinToken);
+  sendJoin({ name, avatar: profile.avatar, token: joinToken }, btn, err, nameEl);
+}
+
+// Sends the join until the server replies. The token makes repeats harmless.
+function sendJoin(data, btn, err, nameEl, wait = 4000) {
+  socket.timeout(wait).emit('player:join', data, (lost, res) => {
+    if (lost) {
+      if (!btn.isConnected) return; // the join screen is gone
+      err.textContent = 'Slow connection. Still trying to join...';
+      return sendJoin(data, btn, err, nameEl, Math.min(wait * 2, 30000));
+    }
     btn.disabled = false;
     if (!res || !res.ok) {
+      store.set('quiz.token', null);
       err.textContent = (res && res.error) || 'Could not join. Try again.';
       return;
     }
@@ -409,9 +433,22 @@ function answer(choice) {
   pending = { qIndex, choice };
   vibrate(30);
   renderGame();
-  socket.emit('player:answer', { qIndex, choice }, (res) => {
+  sendAnswer();
+}
+
+// Sends the tapped answer until the server replies or the question changes.
+function sendAnswer(wait = 3000) {
+  const mine = pending;
+  const { qIndex, choice } = mine;
+  socket.timeout(wait).emit('player:answer', { qIndex, choice }, (lost, res) => {
+    if (pending !== mine) return;
+    if (lost) {
+      // After a disconnect the answer is sent again once the player is resumed.
+      if (socket.connected && mode === 'game' && S.state === 'question' && S.qIndex === qIndex) sendAnswer(wait * 2);
+      return;
+    }
     if (res && res.ok) return;
-    if (pending && pending.qIndex === qIndex) pending = null;
+    pending = null;
     viewKey = '';
     if (S && S.state === 'question' && S.qIndex === qIndex && S.answered === null) {
       app.innerHTML = message('&#9203;', 'Too late', 'That answer came in after the timer.');
