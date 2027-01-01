@@ -11,3 +11,6 @@ quizzes/images/*
 !quizzes/images/big-quiz/
 quizzes/images/big-quiz/*
 !quizzes/images/big-quiz/CREDITS.md
+
+# Downloaded programs (cloudflared)
+tools/

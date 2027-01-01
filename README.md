@@ -23,6 +23,12 @@ The wifi does not need internet access: fonts, avatars and scripts all come from
 
 Use `PORT=4000 scripts/start.sh` for another port. If the QR code shows the wrong IP address (for example with a VPN on), set it yourself: `HOST_IP=192.168.2.18 scripts/start.sh`.
 
+## Playing over the internet
+
+`node scripts/start-online.js` (on Windows: `scripts/start-online-windows.cmd`) starts the server with a temporary public `https://` link from a free Cloudflare quick tunnel, and the QR code uses that link. It needs [cloudflared](https://github.com/cloudflare/cloudflared/releases), either installed or saved as `tools/cloudflared.exe`. The link changes on every start.
+
+Through the link only the player page works. The host screen, editor and API stay limited to the laptop. There is no password: anyone with the link can join. Do not point a tunnel at the normal port (3000); the script uses a separate one (3001) that never gets host access.
+
 ## Running a game
 
 1. Open the host screen in Chrome and cast that tab to the TV with tv-cast (tab sharing includes the tab's sound).

@@ -1,0 +1,443 @@
+{
+  "title": "Gwalior Quiz",
+  "questions": [
+    {
+      "question": "✨ Fun facts: legend says Gwalior is named after whom?",
+      "options": [
+        "A Mughal emperor",
+        "A river",
+        "A saint called Gwalipa",
+        "A Scindia queen"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/gwalior-quiz/q01.jpg"
+    },
+    {
+      "question": "✨ Fun facts: what did Sachin Tendulkar do in Gwalior in 2010?",
+      "options": [
+        "Scored the first men's ODI double century",
+        "Played his last match",
+        "Hit six sixes in an over",
+        "Got out for a duck"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/gwalior-quiz/q02.jpg"
+    },
+    {
+      "question": "✨ Fun facts: an old inscription at Gwalior Fort is famous for showing which number?",
+      "options": [
+        "7",
+        "0",
+        "100",
+        "420"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/gwalior-quiz/q03.jpg"
+    },
+    {
+      "question": "✨ Fun facts: Tansen, the legendary singer of Gwalior, was one of whose nine jewels?",
+      "options": [
+        "Shah Jahan",
+        "Aurangzeb",
+        "Babur",
+        "Akbar"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/gwalior-quiz/q04.jpg"
+    },
+    {
+      "question": "🏰 Monuments: who built the Man Mandir Palace, with its blue tiles, at Gwalior Fort?",
+      "options": [
+        "Raja Man Singh Tomar",
+        "Emperor Akbar",
+        "Rani Lakshmibai",
+        "Madho Rao Scindia"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/gwalior-quiz/q05.jpg"
+    },
+    {
+      "question": "🏰 Monuments: Gujari Mahal was built for which queen?",
+      "options": [
+        "Jodha Bai",
+        "Mumtaz Mahal",
+        "Mrignayani",
+        "Padmavati"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/gwalior-quiz/q06.jpg"
+    },
+    {
+      "question": "🏰 Monuments: the name \"Sas Bahu Temple\" is said to come from Sahastrabahu, a many-armed form of Vishnu.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0,
+      "time": 15,
+      "image": "images/gwalior-quiz/q07.jpg"
+    },
+    {
+      "question": "🏰 Monuments: the story goes that the Jai Vilas Palace roof was tested before hanging the giant chandeliers. With what?",
+      "options": [
+        "Cannons",
+        "Elephants",
+        "Wrestlers",
+        "Baraatis"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/gwalior-quiz/q08.jpg"
+    },
+    {
+      "question": "🏰 Monuments: what did the little silver train at Jai Vilas Palace carry around the dining table?",
+      "options": [
+        "Kachoris",
+        "Love letters",
+        "Gold coins",
+        "Brandy and cigars"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/gwalior-quiz/q09.jpg"
+    },
+    {
+      "question": "🏰 Monuments: singers chew the leaves of which tree at Tansen's tomb, hoping for a sweeter voice?",
+      "options": [
+        "Neem",
+        "Imli (tamarind)",
+        "Peepal",
+        "Mango"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/gwalior-quiz/q10.jpg"
+    },
+    {
+      "question": "🏰 Monuments: how many protected gates and monuments does the official ASI list count at Gwalior Fort?",
+      "options": [
+        "6",
+        "10",
+        "16",
+        "25"
+      ],
+      "correct": 1,
+      "time": 25,
+      "image": "images/gwalior-quiz/q11.jpg"
+    },
+    {
+      "question": "🎒 School rivalry: which of these is the youngest?",
+      "options": [
+        "Scindia Kanya Vidyalaya",
+        "Little Angels",
+        "Gwalior Glory",
+        "The Scindia School"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/gwalior-quiz/q12.jpg"
+    },
+    {
+      "question": "🎒 School rivalry: which school gets to brag about Kartik Aaryan?",
+      "options": [
+        "The Scindia School",
+        "St. Paul's",
+        "Little Angels",
+        "Gwalior Glory"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/gwalior-quiz/q13.jpg"
+    },
+    {
+      "question": "🎒 School rivalry: Little Angels and Gwalior Glory are both on Shivpuri Link Road.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": 0,
+      "time": 15,
+      "image": "images/gwalior-quiz/q14.jpg"
+    },
+    {
+      "question": "🎒 School rivalry: the big one. Which is the best school in Gwalior?",
+      "options": [
+        "Scindia",
+        "Little Angels",
+        "Gwalior Glory",
+        "Whichever one the host went to"
+      ],
+      "correct": 3,
+      "time": 30,
+      "image": "images/gwalior-quiz/q15.jpg"
+    },
+    {
+      "question": "🌟 Famous faces: which of these film personalities was born in Gwalior?",
+      "options": [
+        "Salman Khan",
+        "Sharad Kelkar",
+        "Piyush Mishra",
+        "Anurag Kashyap"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/gwalior-quiz/q16.jpg"
+    },
+    {
+      "question": "🌟 Famous faces: which of these Prime Ministers was born in Gwalior?",
+      "options": [
+        "Atal Bihari Vajpayee",
+        "Lal Bahadur Shastri",
+        "Chaudhary Charan Singh",
+        "P. V. Narasimha Rao"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/gwalior-quiz/q17.jpg"
+    },
+    {
+      "question": "🌟 Famous faces: which of these lyricists was born in Gwalior?",
+      "options": [
+        "Gulzar",
+        "Nida Fazli",
+        "Anand Bakshi",
+        "Javed Akhtar"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/gwalior-quiz/q18.jpg"
+    },
+    {
+      "question": "🌟 Famous faces: Ustad Amjad Ali Khan, born in Gwalior, is a master of which instrument?",
+      "options": [
+        "Sitar",
+        "Sarod",
+        "Santoor",
+        "Tabla"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/gwalior-quiz/q19.jpg"
+    },
+    {
+      "question": "🌟 Famous faces: in which year did Rani Lakshmibai die in Gwalior?",
+      "options": [
+        "1858",
+        "1857",
+        "1861",
+        "1947"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/gwalior-quiz/q20.jpg"
+    },
+    {
+      "question": "🥟 Street food: what is bedai?",
+      "options": [
+        "A cold drink",
+        "A puri with a spiced dal filling",
+        "A milk sweet",
+        "A type of paan"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/gwalior-quiz/q21.jpg"
+    },
+    {
+      "question": "🥟 Street food: at Bahadura, what do people queue up for in the morning that sells out within minutes?",
+      "options": [
+        "Boondi laddu",
+        "Kachori"
+      ],
+      "correct": 1,
+      "time": 15,
+      "image": "images/gwalior-quiz/q22.jpg"
+    },
+    {
+      "question": "🥟 Street food: which nearby town is famous for its gajak?",
+      "options": [
+        "Morena",
+        "Shivpuri",
+        "Datia",
+        "Jhansi"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/gwalior-quiz/q23.jpg"
+    },
+    {
+      "question": "🥟 Street food: what are the two main ingredients of classic gajak?",
+      "options": [
+        "Besan and ghee",
+        "Milk and sugar",
+        "Coconut and cashew",
+        "Til and gud"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/gwalior-quiz/q24.jpg"
+    },
+    {
+      "question": "🥟 Street food: you finish your plate of golgappe. What do you say next?",
+      "options": [
+        "\"Bill please\"",
+        "\"Bhaiya, ek sukhi puri!\"",
+        "\"Do you take cards?\"",
+        "\"Is it gluten free?\""
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/gwalior-quiz/q25.jpg"
+    },
+    {
+      "question": "🗺️ Near Gwalior: which of these towns is closest to Gwalior?",
+      "options": [
+        "Bhind",
+        "Datia",
+        "Morena",
+        "Shivpuri"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/gwalior-quiz/q26.jpg"
+    },
+    {
+      "question": "🗺️ Near Gwalior: which of these towns is in Gwalior district itself?",
+      "options": [
+        "Dabra",
+        "Bhind",
+        "Morena",
+        "Datia"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/gwalior-quiz/q27.jpg"
+    },
+    {
+      "question": "🗺️ Near Gwalior: you take the train from Gwalior towards Agra. Which of these stations comes first?",
+      "options": [
+        "Morena",
+        "Dholpur",
+        "Hetampur",
+        "Banmore"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/gwalior-quiz/q28.jpg"
+    },
+    {
+      "question": "🗺️ Near Gwalior: you take the train from Gwalior towards Jhansi. Which of these comes first?",
+      "options": [
+        "Morena",
+        "Dabra",
+        "Datia",
+        "Bhind"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/gwalior-quiz/q29.jpg"
+    },
+    {
+      "question": "🗺️ Near Gwalior: which direction is Bhind from Gwalior?",
+      "options": [
+        "North-east",
+        "South",
+        "West",
+        "South-west"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/gwalior-quiz/q30.jpg"
+    },
+    {
+      "question": "🗺️ Near Gwalior: which river's ravines, near Morena and Bhind, are famous for filmi daku stories?",
+      "options": [
+        "Ganga",
+        "Narmada",
+        "Chambal",
+        "Godavari"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/gwalior-quiz/q31.jpg"
+    },
+    {
+      "question": "🗺️ Near Gwalior: someone from Dabra moves to Delhi. Where do they say they are from?",
+      "options": [
+        "Dabra",
+        "Delhi",
+        "Mumbai",
+        "Gwalior, obviously"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/gwalior-quiz/q32.jpg"
+    },
+    {
+      "question": "🏙️ City quiz: about how many people lived in Gwalior city (not the whole district) in the 2011 census?",
+      "options": [
+        "5 lakh",
+        "20 lakh",
+        "10.5 lakh",
+        "35 lakh"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/gwalior-quiz/q33.jpg"
+    },
+    {
+      "question": "🏙️ City quiz: how many Vidhan Sabha (assembly) seats does Gwalior district have?",
+      "options": [
+        "3",
+        "4",
+        "9",
+        "6"
+      ],
+      "correct": 3,
+      "time": 20,
+      "image": "images/gwalior-quiz/q34.jpg"
+    },
+    {
+      "question": "🏙️ City quiz: Gwalior grew out of three old towns: Old Gwalior, Lashkar and which other?",
+      "options": [
+        "Thatipur",
+        "Morar",
+        "Hazira",
+        "Birla Nagar"
+      ],
+      "correct": 1,
+      "time": 20,
+      "image": "images/gwalior-quiz/q35.jpg"
+    },
+    {
+      "question": "⛰️ Land and water: what type of rock is the Gwalior Fort hill known for?",
+      "options": [
+        "Sandstone",
+        "Granite",
+        "Marble",
+        "Slate"
+      ],
+      "correct": 0,
+      "time": 20,
+      "image": "images/gwalior-quiz/q36.jpg"
+    },
+    {
+      "question": "⛰️ Land and water: Tighra Dam, which supplies Gwalior's water, is on which river?",
+      "options": [
+        "Chambal",
+        "Sindh",
+        "Sank",
+        "Betwa"
+      ],
+      "correct": 2,
+      "time": 20,
+      "image": "images/gwalior-quiz/q37.jpg"
+    }
+  ]
+}

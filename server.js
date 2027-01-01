@@ -7,6 +7,7 @@
 const express = require('express');
 const compression = require('compression');
 const http = require('http');
+const net = require('net');
 const os = require('os');
 const fs = require('fs');
 const path = require('path');
@@ -16,6 +17,10 @@ const QRCode = require('qrcode');
 const avatars = require('./avatars');
 
 const PORT = Number(process.env.PORT) || 3000;
+// Playing over the internet (scripts/start-online.js): the public address, and
+// the extra port the tunnel connects to.
+const PUBLIC_URL = process.env.PUBLIC_URL || '';
+const TUNNEL_PORT = Number(process.env.TUNNEL_PORT) || 0;
 const QUIZ_DIR = path.join(__dirname, 'quizzes');
 const IMAGE_DIR = path.join(QUIZ_DIR, 'images');
 const PUBLIC_DIR = path.join(__dirname, 'public');
@@ -45,6 +50,15 @@ function isLocal(addr) {
   return ownAddresses().has(String(addr || '').replace(/^::ffff:/, ''));
 }
 
+// Tunnel traffic also comes from this laptop's own address, so the address alone
+// is not enough: refuse the tunnel port, and anything a proxy passed on.
+const PROXY_HEADERS = ['cf-connecting-ip', 'cf-ray', 'x-forwarded-for', 'x-forwarded-host', 'forwarded'];
+function isHostRequest(req) {
+  if (req.socket.viaTunnel) return false;
+  if (PROXY_HEADERS.some((h) => req.headers[h] !== undefined)) return false;
+  return isLocal(req.socket.remoteAddress);
+}
+
 function lanAddress() {
   if (process.env.HOST_IP) return process.env.HOST_IP;
   const prefer = ['en0', 'en1', 'eth0', 'wlan0'];
@@ -60,6 +74,7 @@ function lanAddress() {
 }
 
 function joinUrl() {
+  if (PUBLIC_URL) return PUBLIC_URL;
   return `http://${lanAddress()}:${PORT}/`;
 }
 
@@ -419,7 +434,7 @@ app.disable('x-powered-by');
 app.use(compression()); // many phones load the page at once over the same wifi
 
 const localOnly = (req, res, next) =>
-  isLocal(req.socket.remoteAddress)
+  isHostRequest(req)
     ? next()
     : res.status(403).send('This page only works on the laptop that runs the quiz server.');
 
@@ -500,7 +515,7 @@ app.get('/avatar/:file', (req, res) => {
 
 app.get('/', (req, res, next) => {
   // The laptop opens the host screen by default; phones get the player page.
-  if (isLocal(req.socket.remoteAddress) && req.query.play === undefined) return res.redirect('/host/');
+  if (isHostRequest(req) && req.query.play === undefined) return res.redirect('/host/');
   next();
 });
 app.use(express.static(path.join(PUBLIC_DIR, 'player')));
@@ -511,7 +526,7 @@ const server = http.createServer(app);
 io = new Server(server);
 
 io.on('connection', (socket) => {
-  const local = isLocal(socket.handshake.address);
+  const local = isHostRequest(socket.request);
   let player = null;
 
   socket.on('host:hello', () => {
@@ -613,6 +628,16 @@ io.on('connection', (socket) => {
     }, AWAY_MS + 50);
   });
 });
+
+if (TUNNEL_PORT) {
+  // Same server, but every connection is marked as coming from the internet.
+  net
+    .createServer({ allowHalfOpen: true, noDelay: true }, (s) => {
+      s.viaTunnel = true;
+      server.emit('connection', s);
+    })
+    .listen(TUNNEL_PORT, '127.0.0.1');
+}
 
 server.listen(PORT, () => {
   console.log('AltQuiz is running.');
